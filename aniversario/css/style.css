@@ -55,7 +55,7 @@
    .s7{
       background-image: url(../imagem/wallpaper4.webp);
       background-attachment: fixed;
-      height: 460px;
+      height: 960px;
       background-size: cover;
       padding-top: 100px;
       border: 3px solid black;
@@ -208,4 +208,5 @@
   .s10{
    font-size: 205px;
   }
+
 }
