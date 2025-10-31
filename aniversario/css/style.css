@@ -1,0 +1,211 @@
+@media (max-width:4096px){
+   .s1{
+      height: 700px;
+     
+      
+     
+   }
+   .s1 img{
+      width: 50px;
+      height: 50px;
+      margin-top: 50px;
+      margin-bottom: 50px;
+   }
+   .sei{
+      height: 34px;
+      border: none;
+   }
+   body{
+      background: linear-gradient(to right, orange, green);
+   }
+   .s3 img{
+      margin-top: 23px;
+      border-top: 6px solid red;
+      border-right: 6px solid green;
+      border-bottom: 6px solid blue;
+      border-left: 6px solid yellow;
+   }
+   .s2{
+      background: linear-gradient(to right, red, orange, yellow, green, blue, purple);
+   }
+  .n1:hover{
+    transform: scale(0.9);
+   }
+   .n1{
+    transition: transform 0.3s ease;
+    margin-left: 500px;
+    margin-top: 30px;
+    border-radius: 23px;
+   }
+   .ff{
+      border: 5px solid black;
+      height: 200px;
+      margin-left: 34px;
+      background-image:url(../imagem/wallpaper2.jpg) ;
+   }
+   .s6{
+      padding-top: 12px;
+      background-image: url(../imagem/wallpaper3.webp);
+      padding-left: 44px;
+   }
+   p{
+      font-size: 14px;
+      color: white;
+   }
+   .s7{
+      background-image: url(../imagem/wallpaper4.webp);
+      background-attachment: fixed;
+      height: 460px;
+      background-size: cover;
+      padding-top: 100px;
+      border: 3px solid black;
+     
+   }
+   .s7 h1{
+      font-size: 34px;
+      background-color: rgba(128, 128, 128, 0.568);
+   }
+   .s7 p{
+      font-size: 29px;
+      color: rgb(24, 39, 238);
+     background: linear-gradient(90deg, rgb(255, 0, 0), rgb(250, 113, 1), rgb(60, 255, 0), rgb(62, 128, 0), blue, indigo, violet);
+     background-size: 400%;
+     -webkit-background-clip: text;
+     -webkit-text-fill-color: transparent;
+     animation: arcoiris 6s linear infinite;
+   }
+   .gg{
+      margin-top: 56px;
+      height: 210px;
+      margin-left: 125px;
+   }
+   .se{
+      z-index: 2;
+      position: fixed;
+      visibility: hidden;
+      background-color: rgba(12, 12, 12, 0.288);
+      height: 700px;
+      display: grid;
+      grid-template-columns: 0fr;
+      overflow: hidden;
+      left: 200px;
+     
+
+   }
+   #menu:target{
+    visibility: visible;
+    width: 40%;
+    grid-template-columns: 1fr;
+}
+.kk{
+   margin-left: 43px;
+   line-height: 23px;
+}
+.s8{
+   font-size: 55px;
+   padding-top: 60px;
+   background-image: url(../imagem/78.gif);
+   background-size: cover;
+}
+  .diferente{
+   height: 400px;
+   margin-top: 45px;
+  }
+  .juju{
+   margin-top: 34px;
+   border: 23px solid linear-gradient(to right, orange, green);
+   height: 400px;
+   padding: 5px 17px 5px 17px;
+   background-color: aqua;
+  }
+  .s9 div{
+   background: white;
+   padding: 10px;
+   border-radius: 200px;
+   background: linear-gradient(to right,  green, blue, purple);
+   border: 23px solid linear-gradient(to right, orange, green);
+  }
+  .fui{
+   height: 300px;
+   border-radius: 13px;
+   
+  }
+  .s10{
+   font-size: 220px;
+   line-height: 232px;
+  }
+  .ii{
+   margin-bottom: 15px;
+  }
+}
+/*tablet*/
+@media (max-width:768px) {
+   
+    
+}
+/*celular*/
+@media(max-width:576px){
+   
+   
+   
+   .menu1{
+      display: block;
+   }
+   .menu2{
+      display: none;
+   }
+   #mostrar{
+      display: none;
+   }
+   #mostrar:target{
+      display: block;
+   }
+    body:has(#mostrar:target)  .menu1 {
+        display: none; 
+    }
+     body:has(#mostrar:target) .menu2 {
+        display: block; 
+     }
+   .menu2{
+     font-size: 45px;
+   }
+   .n1{
+      margin-left: 100px;
+      transition: trasform 0.5s ease;
+      transition: 1s;
+   }
+   .n1:hover{
+      transition: scale(0.9);
+      border-radius: 23px;
+      transition: 1s;
+   }
+   .s7{
+      height: 1400px;
+   }
+   .s8{
+      padding-top: 0;
+   }
+   .diferente{
+      height: 122px;
+     
+   }
+     .s9 div{
+
+   background: white;
+   margin-left: 12px;
+   border-radius: 10px;
+   border: 12px solid ;
+   background: white;
+   
+   
+   background: linear-gradient(to right,  green, blue, purple);
+   border: 23px solid linear-gradient(to right, orange, green);
+  }
+  .fui{
+   height: 203px;
+   border-radius: 12px;
+  }
+  .s10{
+   font-size: 205px;
+  }
+}
